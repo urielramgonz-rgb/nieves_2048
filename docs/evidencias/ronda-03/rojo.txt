@@ -1,0 +1,30 @@
+﻿PS C:\Users\uriel\nieves_2048> flutter test
+
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+flutter.bat : test/motor_2048_test.dart:26:33: Error: Member not found: 'Motor2048.moverFilaIzquierda'.
+En línea: 39 Carácter: 31
++ '@; Push-Location $base; $out=& flutter test 2>&1 | Out-String; $code ...
++                               ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test/motor_2048...FilaIzquierda'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    final resultado = Motor2048.moverFilaIzquierda([null, 2, 2, 4]);
+                                ^^^^^^^^^^^^^^^^^^
+test/motor_2048_test.dart:33:33: Error: Member not found: 'Motor2048.moverFilaIzquierda'.
+    final resultado = Motor2048.moverFilaIzquierda([2, 4, null, null]);
+                                ^^^^^^^^^^^^^^^^^^
+00:00 +0 -1: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart [E]
+  Failed to load "C:/Users/uriel/nieves_2048/test/motor_2048_test.dart":
+  Compilation failed for testPath=C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: test/motor_2048_test.dart:26:33: Error: Member not found: 'Motor2048.moverFilaIzquierda'.
+      final resultado = Motor2048.moverFilaIzquierda([null, 2, 2, 4]);
+                                  ^^^^^^^^^^^^^^^^^^
+  test/motor_2048_test.dart:33:33: Error: Member not found: 'Motor2048.moverFilaIzquierda'.
+      final resultado = Motor2048.moverFilaIzquierda([2, 4, null, null]);
+                                  ^^^^^^^^^^^^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+
+Exit code: 1

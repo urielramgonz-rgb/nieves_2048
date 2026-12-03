@@ -1,0 +1,8 @@
+PS C:\Users\uriel\nieves_2048> flutter run -d windows
+Launching lib\main.dart on Windows in debug mode...
+Building Windows application... 7.4s
+Built build\windows\x64\runner\Debug\nieves_2048.exe
+Using the Impeller rendering backend (OpenGLESSDF).
+Syncing files to device Windows... 78ms
+
+La aplicacion abrio con titulo, puntaje y tablero 4x4 completo. Se omitieron las direcciones localhost del servicio de depuracion.

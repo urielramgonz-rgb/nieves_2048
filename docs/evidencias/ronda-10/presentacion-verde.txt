@@ -1,0 +1,4 @@
+PS C:\Users\uriel\nieves_2048> flutter test test/presentacion_test.dart
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/presentacion_test.dart
+00:00 +0: tablero completo visible y movimiento por deslizamiento
+00:00 +1: All tests passed!

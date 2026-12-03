@@ -1,0 +1,3 @@
+PS C:\Users\uriel\nieves_2048> flutter analyze
+Analyzing nieves_2048...
+No issues found! (ran in 1.2s)

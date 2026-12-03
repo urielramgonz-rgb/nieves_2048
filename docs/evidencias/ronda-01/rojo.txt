@@ -1,0 +1,37 @@
+﻿PS C:\Users\uriel\nieves_2048> flutter test
+
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+flutter.bat : test/motor_2048_test.dart:2:8: Error: Error when reading 'lib/logica/motor_2048.dart': El sistema no 
+puede encontrar la ruta especificada
+En línea: 17 Carácter: 31
++ '@; Push-Location $base; $out=& flutter test 2>&1 | Out-String; $code ...
++                               ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test/motor_2048...ta especificada:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+import 'package:nieves_2048/logica/motor_2048.dart';
+       ^
+test/motor_2048_test.dart:6:23: Error: Undefined name 'Motor2048'.
+    final resultado = Motor2048.compactarFila([2, null, 4, null]);
+                      ^^^^^^^^^
+test/motor_2048_test.dart:11:23: Error: Undefined name 'Motor2048'.
+    final resultado = Motor2048.compactarFila([2, 4, 8, 16]);
+                      ^^^^^^^^^
+00:00 +0 -1: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart [E]
+  Failed to load "C:/Users/uriel/nieves_2048/test/motor_2048_test.dart":
+  Compilation failed for testPath=C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: test/motor_2048_test.dart:2:8: Error: Error when reading 'lib/logica/motor_2048.dart': El sistema no puede encontrar la ruta especificada
+  import 'package:nieves_2048/logica/motor_2048.dart';
+         ^
+  test/motor_2048_test.dart:6:23: Error: Undefined name 'Motor2048'.
+      final resultado = Motor2048.compactarFila([2, null, 4, null]);
+                        ^^^^^^^^^
+  test/motor_2048_test.dart:11:23: Error: Undefined name 'Motor2048'.
+      final resultado = Motor2048.compactarFila([2, 4, 8, 16]);
+                        ^^^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+
+Exit code: 1

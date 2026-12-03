@@ -1,0 +1,17 @@
+PS C:\Users\uriel\nieves_2048> flutter test test/presentacion_test.dart
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/presentacion_test.dart
+test/presentacion_test.dart:16:30: Error: Member not found: 'MotorJuego.conGrid'.
+    final motor = MotorJuego.conGrid(
+                             ^^^^^^^
+test/presentacion_test.dart:26:37: Error: No named parameter with the name 'crearMotor'.
+      MaterialApp(home: JuegoScreen(crearMotor: () => motor)),
+                                    ^^^^^^^^^^
+lib/presentation/juego_screen.dart:100:9: Context: Found this candidate, but the arguments don't match.
+  const JuegoScreen({super.key});
+        ^^^^^^^^^^^
+00:00 +0 -1: loading C:/Users/uriel/nieves_2048/test/presentacion_test.dart [E]
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  C:/Users/uriel/nieves_2048/test/presentacion_test.dart: loading C:/Users/uriel/nieves_2048/test/presentacion_test.dart
+Tool exit code: 1

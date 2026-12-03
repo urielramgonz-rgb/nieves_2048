@@ -1,0 +1,8 @@
+﻿PS C:\Users\uriel\nieves_2048> flutter test
+
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+00:00 +0: compactarFila quita los huecos y mantiene el orden
+00:00 +1: compactarFila sin huecos no cambia nada
+00:00 +2: All tests passed!
+
+Exit code: 0

@@ -1,0 +1,12 @@
+PS C:\Users\uriel\nieves_2048> flutter test test/presentacion_test.dart
+horizontal drag velocity: 0.0
+Expected: a value less than <795.375>
+Actual: <795.375>
+Which: is not a value less than <795.375>
+Test description: tablero completo visible y movimiento por deslizamiento
+00:00 +0 -1: tablero completo visible y movimiento por deslizamiento [E]
+00:00 +0 -1: Some tests failed.
+
+Failing test:
+  C:/Users/uriel/nieves_2048/test/presentacion_test.dart: tablero completo visible y movimiento por deslizamiento
+Tool exit code: 1

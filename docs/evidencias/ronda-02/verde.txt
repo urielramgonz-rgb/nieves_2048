@@ -1,0 +1,10 @@
+﻿PS C:\Users\uriel\nieves_2048> flutter test
+
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+00:00 +0: compactarFila quita los huecos y mantiene el orden
+00:00 +1: compactarFila sin huecos no cambia nada
+00:00 +2: fusionarFila combina un par adyacente igual
+00:00 +3: fusionarFila no fusiona tres iguales seguidos mas de una vez
+00:00 +4: All tests passed!
+
+Exit code: 0

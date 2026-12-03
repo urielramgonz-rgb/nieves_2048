@@ -1,0 +1,30 @@
+﻿PS C:\Users\uriel\nieves_2048> flutter test
+
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+flutter.bat : test/motor_2048_test.dart:16:33: Error: Member not found: 'Motor2048.fusionarFila'.
+En línea: 2 Carácter: 150
++ ... 02" | Out-Null; Push-Location $base; $out=& flutter test 2>&1 | Out-S ...
++                                               ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test/motor_2048....fusionarFila'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    final resultado = Motor2048.fusionarFila([2, 2, 4, null]);
+                                ^^^^^^^^^^^^
+test/motor_2048_test.dart:22:33: Error: Member not found: 'Motor2048.fusionarFila'.
+    final resultado = Motor2048.fusionarFila([2, 2, 2, null]);
+                                ^^^^^^^^^^^^
+00:00 +0 -1: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart [E]
+  Failed to load "C:/Users/uriel/nieves_2048/test/motor_2048_test.dart":
+  Compilation failed for testPath=C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: test/motor_2048_test.dart:16:33: Error: Member not found: 'Motor2048.fusionarFila'.
+      final resultado = Motor2048.fusionarFila([2, 2, 4, null]);
+                                  ^^^^^^^^^^^^
+  test/motor_2048_test.dart:22:33: Error: Member not found: 'Motor2048.fusionarFila'.
+      final resultado = Motor2048.fusionarFila([2, 2, 2, null]);
+                                  ^^^^^^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: loading C:/Users/uriel/nieves_2048/test/motor_2048_test.dart
+
+Exit code: 1

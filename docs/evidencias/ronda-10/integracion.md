@@ -1,0 +1,1 @@
+﻿La prueba de integración se agregó después de que el motor de juego quedó en verde, como la guía indica. Se ejecutó directamente contra la implementación acumulada; pasó sin crear una falla artificial.

@@ -1,0 +1,13 @@
+﻿PS C:\Users\uriel\nieves_2048> flutter test
+
+00:00 +0: loading C:/Users/uriel/nieves_2048/test/grid_test.dart
+00:00 +0: C:/Users/uriel/nieves_2048/test/grid_test.dart: moverIzquierda aplica el movimiento a las 4 filas
+00:00 +1: C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: compactarFila quita los huecos y mantiene el orden
+00:00 +2: C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: compactarFila sin huecos no cambia nada
+00:00 +3: C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: fusionarFila combina un par adyacente igual
+00:00 +4: C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: fusionarFila no fusiona tres iguales seguidos mas de una vez
+00:00 +5: C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: mover una fila hacia la izquierda compacta y fusiona correctamente
+00:00 +6: C:/Users/uriel/nieves_2048/test/motor_2048_test.dart: una fila ya en su posicion final reporta seMovio en falso
+00:00 +7: All tests passed!
+
+Exit code: 0
