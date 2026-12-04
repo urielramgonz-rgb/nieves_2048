@@ -1,11 +1,3 @@
-# Nieves 2048
-
-Juego Flutter inspirado en 2048 y en los sabores de nieve de Dolores Hidalgo. La implementación sigue las 10 rondas TDD del manual. La suite final reúne 21 pruebas: los 20 casos descritos durante las rondas y una prueba de presentación.
-
-## Evidencias por ronda
-
-Las salidas de consola en texto se conservan en `docs/evidencias` como respaldo de cada ciclo. Las capturas PNG de ejecuciones reales se muestran directamente debajo de la ronda correspondiente.
-
 1. **Ronda 1 · Compactar una fila**
    - Rojo: captura de la prueba ejecutada en la terminal.
 
@@ -115,20 +107,3 @@ Las salidas de consola en texto se conservan en `docs/evidencias` como respaldo 
 La siguiente captura muestra la ejecución acumulada de `flutter test`: las 21 pruebas, incluida la prueba de presentación, aprobaron.
 
 ![Suite completa en verde: 21 pruebas aprobadas](docs/evidencias/ronda-10/suite-final.png)
-
-Las capturas auténticas de las pruebas se muestran directamente en cada ronda. Los archivos `.txt` se conservan como registros históricos complementarios.
-
-## Verificación final
-
-- `flutter test`: 21 pruebas aprobadas.
-- `flutter analyze`: sin problemas.
-- `flutter run -d windows`: la aplicación se ejecutó y mostró el tablero 4×4.
-- `flutter test test/presentacion_test.dart`: la prueba del tablero y el gesto pasó (1 prueba).
-
-La prueba de presentación comprueba que se vean las 16 celdas y que un gesto desplace las fichas. La prueba de integración se agregó al final, con el motor ya implementado, y pasó sin crear una falla artificial.
-
-## Referencias
-
-- Manual TDD de Nieves 2048 proporcionado para la actividad.
-- [Repositorio de ejemplo](https://github.com/Oswaldo2518/nieves_2048).
-- [README del repositorio de ejemplo](https://github.com/Oswaldo2518/nieves_2048/blob/main/README.md).
