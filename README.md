@@ -57,7 +57,9 @@ Las salidas de consola de rojo y verde se conservaron como archivos `.txt` en `d
     - Presentación, resultado final: [salida de la prueba](docs/evidencias/ronda-10/presentacion-verde.txt)
     - Análisis estático: [salida de Flutter Analyze](docs/evidencias/ronda-10/analisis.txt)
     - Ejecución manual de escritorio: [registro](docs/evidencias/ronda-10/aplicacion.txt)
-    - Motor de juego: [captura de tres pruebas aprobadas](docs/evidencias/ronda-10/motor-juego-verde.png)
+    - Motor de juego: tres pruebas aprobadas.
+
+      ![Motor de juego en verde: tres pruebas aprobadas](docs/evidencias/ronda-10/motor-juego-verde.png)
 
 ## Capturas de verificación final
 
