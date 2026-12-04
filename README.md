@@ -4,62 +4,111 @@ Juego Flutter inspirado en 2048 y en los sabores de nieve de Dolores Hidalgo. La
 
 ## Evidencias por ronda
 
-Las salidas de consola de rojo y verde se conservaron como archivos `.txt` en `docs/evidencias`. Las imágenes incluidas son capturas de ejecuciones reales en verde; se agrupan por ciclo de pruebas para que se vea el comando y el resultado de cada grupo.
+Las salidas de consola en texto se conservan en `docs/evidencias` como respaldo de cada ciclo. Las capturas PNG de ejecuciones reales se muestran directamente debajo de la ronda correspondiente.
 
 1. **Ronda 1 · Compactar una fila**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-01/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-01/verde.txt)
+   - Rojo: captura de la prueba ejecutada en la terminal.
+
+   ![Captura de la prueba roja de la ronda 1](docs/evidencias/ronda-01/rojo.png)
+
+   - Verde: captura de las dos pruebas aprobadas.
+
+   ![Captura de la prueba verde de la ronda 1: dos pruebas aprobadas](docs/evidencias/ronda-01/verde.png)
 
 2. **Ronda 2 · Fusionar fichas iguales**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-02/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-02/verde.txt)
+   - Rojo: captura de los dos casos que requieren `fusionarFila`.
+
+   ![Captura roja de la ronda 2: falta implementar fusionarFila](docs/evidencias/ronda-02/rojo.png)
+
+   - Verde: captura de las cuatro pruebas acumuladas aprobadas.
+
+   ![Captura de la prueba verde de la ronda 2: cuatro pruebas aprobadas](docs/evidencias/ronda-02/verde.png)
 
 3. **Ronda 3 · Mover una fila a la izquierda**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-03/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-03/verde.txt)
-   - Captura de las pruebas acumuladas del motor de filas (6 pruebas):
+   - Rojo: captura de los dos casos que requieren mover la fila a la izquierda.
+
+   ![Captura roja de la ronda 3: falta implementar moverFilaIzquierda](docs/evidencias/ronda-03/rojo.png)
+
+   - Verde: captura de las seis pruebas acumuladas aprobadas.
 
    ![Motor de filas en verde: seis pruebas aprobadas](docs/evidencias/ronda-03/motor-fila-verde.png)
 
 4. **Ronda 4 · Mover la cuadrícula a la izquierda**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-04/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-04/verde.txt)
+   - Rojo: captura del movimiento de las cuatro filas antes de implementar `Grid`.
+
+   ![Captura roja de la ronda 4: Grid aún no existe](docs/evidencias/ronda-04/rojo.png)
+
+   - Verde: captura de las siete pruebas acumuladas aprobadas.
+
+   ![Captura verde de la ronda 4: siete pruebas aprobadas](docs/evidencias/ronda-04/verde.png)
 
 5. **Ronda 5 · Mover a la derecha**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-05/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-05/verde.txt)
+   - Rojo: captura del test que requiere `moverDerecha`.
+
+   ![Captura roja de la ronda 5: falta implementar moverDerecha](docs/evidencias/ronda-05/rojo.png)
+
+   - Verde: captura de los ocho tests acumulados aprobados.
+
+   ![Captura verde de la ronda 5: ocho tests aprobados](docs/evidencias/ronda-05/verde.png)
 
 6. **Ronda 6 · Mover arriba y abajo mediante transposición**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-06/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-06/verde.txt)
+   - Rojo: captura de los tests verticales antes de agregar la transposición.
+
+   ![Captura roja de la ronda 6: faltan moverArriba y moverAbajo](docs/evidencias/ronda-06/rojo.png)
+
+   - Verde: captura de los diez tests acumulados aprobados.
+
+   ![Captura verde de la ronda 6: diez tests aprobados](docs/evidencias/ronda-06/verde.png)
 
 7. **Ronda 7 · Agregar una ficha aleatoria de forma comprobable**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-07/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-07/verde.txt)
+   - Rojo: captura de los tests antes de implementar la ficha aleatoria.
+
+   ![Captura roja de la ronda 7: faltan Grid.vacio y agregarFichaAleatoria](docs/evidencias/ronda-07/rojo.png)
+
+   - Verde: captura de los doce tests acumulados aprobados.
+
+   ![Captura verde de la ronda 7: doce tests aprobados](docs/evidencias/ronda-07/verde.png)
 
 8. **Ronda 8 · Detectar movimientos posibles y fin del juego**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-08/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-08/verde.txt)
+   - Rojo: captura de los casos de cuadrícula sin lógica de fin de juego.
+
+   ![Captura roja de la ronda 8: falta hayMovimientosPosibles](docs/evidencias/ronda-08/rojo.png)
+
+   - Verde: captura de los quince tests acumulados aprobados.
+
+   ![Captura verde de la ronda 8: quince tests aprobados](docs/evidencias/ronda-08/verde.png)
 
 9. **Ronda 9 · Detectar la victoria**
-   - Rojo: [salida de la prueba](docs/evidencias/ronda-09/rojo.txt)
-   - Verde: [salida de la prueba](docs/evidencias/ronda-09/verde.txt)
-   - Captura de las pruebas acumuladas de cuadrícula (11 pruebas):
+   - Rojo: captura de los tests antes de agregar `haGanado`.
+
+   ![Captura roja de la ronda 9: falta implementar haGanado](docs/evidencias/ronda-09/rojo.png)
+
+   - Verde: captura de las once pruebas de cuadrícula aprobadas.
 
    ![Pruebas de cuadrícula en verde: once pruebas aprobadas](docs/evidencias/ronda-09/grid-verde.png)
 
 10. **Ronda 10 · Motor de juego, integración y presentación**
-    - Rojo del motor: [salida de la prueba](docs/evidencias/ronda-10/rojo.txt)
-    - Verde del motor: [salida de la prueba](docs/evidencias/ronda-10/verde.txt)
-    - Integración: [salida de la prueba](docs/evidencias/ronda-10/integracion.txt)
-    - Presentación, intento inicial: [salida de la prueba](docs/evidencias/ronda-10/presentacion-rojo.txt)
-    - Presentación, gesto: [salida del intento](docs/evidencias/ronda-10/presentacion-gesto-rojo.txt)
-    - Presentación, resultado final: [salida de la prueba](docs/evidencias/ronda-10/presentacion-verde.txt)
-    - Análisis estático: [salida de Flutter Analyze](docs/evidencias/ronda-10/analisis.txt)
-    - Ejecución manual de escritorio: [registro](docs/evidencias/ronda-10/aplicacion.txt)
-    - Motor de juego: tres pruebas aprobadas.
+    - Rojo del motor: captura de los tres tests antes de implementar `MotorJuego`.
+
+      ![Captura roja del motor de juego: falta MotorJuego](docs/evidencias/ronda-10/rojo.png)
+
+    - Verde del motor: captura de los tres tests aprobados.
 
       ![Motor de juego en verde: tres pruebas aprobadas](docs/evidencias/ronda-10/motor-juego-verde.png)
+
+    - Integración: captura de los veinte tests acumulados aprobados.
+
+      ![Captura de integración: veinte tests aprobados](docs/evidencias/ronda-10/integracion.png)
+
+    - Presentación, intento inicial: captura del test antes de habilitar la inyección del motor.
+
+      ![Captura roja del test de presentación: falta la inyección del motor](docs/evidencias/ronda-10/presentacion-rojo.png)
+    - Gesto horizontal: incluido en el test de presentación.
+    - Presentación, resultado final: captura del test verde.
+
+      ![Captura verde de presentación: el tablero y el gesto aprobaron](docs/evidencias/ronda-10/presentacion-verde.png)
+    - Análisis estático: [salida de Flutter Analyze](docs/evidencias/ronda-10/analisis.txt)
+    - Ejecución manual de escritorio: [registro](docs/evidencias/ronda-10/aplicacion.txt)
 
 ## Capturas de verificación final
 
@@ -67,7 +116,7 @@ La siguiente captura muestra la ejecución acumulada de `flutter test`: las 21 p
 
 ![Suite completa en verde: 21 pruebas aprobadas](docs/evidencias/ronda-10/suite-final.png)
 
-Los resultados históricos de las fases rojas y verdes se consultan en sus archivos `.txt`. Las capturas PNG disponibles son de las comprobaciones actuales en verde; no se generaron fallos artificiales para rehacer capturas rojas después de implementar el juego.
+Las capturas auténticas de las pruebas se muestran directamente en cada ronda. Los archivos `.txt` se conservan como registros históricos complementarios.
 
 ## Verificación final
 
